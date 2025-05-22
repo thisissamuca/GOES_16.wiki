@@ -1,1 +1,1 @@
-REGISTRO - QUALIFICAÇÃO DO PRODUTO FDCF DO GOES-16 UTILIZANDO ÍNDICES ESPECTRAIS PARA IDENTIFICAÇÃO DE ÁREAS QUEIMADAS NO PANTANAL NO PERÍODO DE 2020 A 2024.
+Registro do artigo: Qualificação do Produto FDCF do GOES-16 Utilizando Índices Espectrais para Identificação de Áreas Queimadas no Pantanal no Periódo de 2020 a 2024.
