@@ -103,6 +103,8 @@ De forma resumida, esse algoritmo acessa o arquivo **.nc**, extrai sua matriz em
 
 De forma resumida, o algoritmo de aplicação de máscara irá multiplicar as imagens do produto *ABI-L2-CMIPF*_***M6C03*** pela máscara binarizada. Depois de obter o resultado, todos os valores menores que 0.15 irão ser convertidos para ```NaN```. Acredita-se que valores de reflectância menores que 15% estão relacionados à água, obtendo-se, assim, uma máscara híbrida de nuvem e água. O algoritmo multiplica essa matriz resultante pela matriz da imagem, obtendo-se uma imagem apenas com elementos alvos da superfície.
 
+**OBS: A efetividade e a autenticidade dos valores da imagem dado a aplicação da máscara pós processamento é errônea. Experimentos constam que a aplicação da máscara durante a fase de pré processamento resulta em imagens mais fiéis e autenticas. Além disso a velocidade de operação dos algoritmos é amplamente aumentada quando as imagens são pré processadas corretamente, isto é, com exclusão de valores inúteis como nuvem e água.**
+
 # 20/05/2025
 
 Execução do <u>algoritmo</u> de aplicação de máscaras.
