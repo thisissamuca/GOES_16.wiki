@@ -146,3 +146,7 @@ Organização de arquivos no Google Drive: Renomeação e exclusão de arquivos 
 Organização do Figma.
 
 Organização do GitHub.
+
+# 13/06/2025
+
+Alteração do algoritmo de aquisição de arquivos. Agora pode ser executado fora do Google Colab.
