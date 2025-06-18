@@ -147,6 +147,6 @@ Organização do Figma.
 
 Organização do GitHub.
 
-# 13/06/2025
+# 18/06/2025
 
-Alteração do algoritmo de aquisição de arquivos. Agora pode ser executado fora do Google Colab.
+Alteração do algoritmo de aquisição e processamento de arquivos. Agora o algoritmo possui um controle dos arquivos que entram e saem. Além disso, há remoção dos arquivos brutos de entrada para não sobrecarregar o sistema.
