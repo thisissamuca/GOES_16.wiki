@@ -150,3 +150,31 @@ Organização do GitHub.
 # 18/06/2025
 
 Alteração do algoritmo de aquisição e processamento de arquivos. Agora o algoritmo possui um controle dos arquivos que entram e saem. Além disso, há remoção dos arquivos brutos de entrada para não sobrecarregar o sistema.
+
+# 01/07/2025 - 05/08/2025
+
+## Alteração dos algoritmos
+
+### 1) Algoritmo de aquisição de arquivos NetCDF4.
+
+- A aquisição é feita em todos os arquivos (6 arquivos) dos horários estabelecidos (13 a 21 UTM). Antigamente, o algoritmo adquiria somente um arquivo por horário.
+
+### 2) Algoritmo de aquisição de máscaras.
+
+- Adaptado para as mudanças feitas no algoritmo "Algoritmo de aquisição de arquivos NetCDF4".
+
+### 3) Algoritmo de aplicação de máscaras.
+
+- Esse algoritmo trabalha com arquivos NetCDF4 e GeoTIFF, possibilitando a exclusão do algoritmo de conversão para GeoTIFF.
+
+### 4) Algoritmo de recorte.
+
+- Foi desenvolvido um algoritmo que recorta a área de interesse. Este é executado durante a etapa de pre-processamento.
+
+### 5) Algoritmo de aquisição de corpos hídricos.
+
+- Foi desenvolvido um algoritmo que exclui os corpos hídricos com base na banda do NIR. Os valores abaixo de 8% de reflectância são excluídos. Diverge do antigo algoritmo, pois o mesmo exclui-a valores abaixo de 15%.
+
+### 6) Algoritmo de aplicação das máscaras hídricas.
+
+- Foi desenvolvido um algoritmo que aplica o algoritmo "Algoritmo de aquisição de corpos hídricos" em todos os arquivos.
