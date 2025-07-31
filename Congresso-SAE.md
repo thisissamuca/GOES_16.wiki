@@ -4,7 +4,7 @@ QUALIFICAÇÃO DO PRODUTO FDCF DO GOES-16 UTILIZANDO ÍNDICES ESPECTRAIS PARA ID
 
 # Introdução
 
-Nos últimos anos o Pantanal, maior planície tropical inundada do mundo, vem sofrendo secas severas e está cada vez mais suscetível a ocorrência de queimadas da superfície vegetada. O objetivo do trabalho é qualificar e refinar a previsão de incêndios a partir do produto ABI-L2-FDCF do GOES-16 utilizando vários índices de vegetação e queimadas, tais como o NDVI e NBR.
+Nos últimos anos o Pantanal, maior planície tropical inundada do mundo, vem sofrendo secas severas e está cada vez mais suscetível a ocorrência de queimadas da superfície vegetada. O objetivo do trabalho é qualificar e refinar a previsão de incêndios a partir do produto ABI-L2-FDCF do GOES-16 utilizando vários índices de vegetação e queimadas tais como o NDVI e NBR.
 
 O produto ABI-L2-FDCF do GOES-16 é uma série de imagens horárias de arquivos no formato NetCDF4 que fornecem variáveis como temperatura, área e poder radiativo a fim de caracterizar pontos da superfície terrestre onde provavelmente ocorreram incêndios. Alguns desses dados gerados possuem valores que não coincidem com a caracterização de incêndios, além disso, a correlação entre as variáveis que geram os pontos na superfície terrestre, embora gerados por um algoritmo autêntico, possuem uma previsão fraca, isto é, não possui qualificação estatística. A integração dos índices espectrais a fim de qualificar o produto ABI-L2-FDCF é uma boa alternativa para validar ainda mais a previsão de incêndios e queimadas no Pantanal.
 
